@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A Love Letter ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;overflow:hidden;background:linear-gradient(135deg,#250b20,#6d173f,#c04469);font-family:Georgia,serif;color:#54213a}
+.wrap{width:min(100%,620px);text-align:center;position:relative;z-index:2}.eyebrow{color:#ffe5ed;font:600 12px system-ui;letter-spacing:3px;text-transform:uppercase;margin-bottom:18px}
+.card{background:#fff8f3;border-radius:25px;padding:clamp(24px,6vw,44px);box-shadow:0 24px 80px #16030e99;position:relative;animation:appear 1s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(35px) scale(.96)}to{opacity:1;transform:none}}
+.bigheart{font-size:45px;display:inline-block;animation:beat 1.25s infinite}@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.22)}30%{transform:scale(1)}45%{transform:scale(1.14)}}
+h1{font-weight:normal;font-size:clamp(32px,8vw,48px);color:#a22f5d;margin:8px 0}.sub{font:14px system-ui;color:#95677b;margin:0 0 24px}
+button{border:0;border-radius:30px;padding:14px 25px;background:linear-gradient(90deg,#a92f5c,#d34f78);color:white;font:700 15px system-ui;cursor:pointer;box-shadow:0 8px 20px #a92f5c44;transition:transform .2s}button:active{transform:scale(.96)}
+.letter{display:none;text-align:left;line-height:1.85;font-size:17px;margin-top:25px;animation:unfold .9s ease both}@keyframes unfold{from{opacity:0;transform:translateY(18px);clip-path:inset(0 0 100%)}to{opacity:1;transform:none;clip-path:inset(0)}}
+.letter p{margin:0 0 15px}.sign{color:#a22f5d;font-style:italic;font-size:20px;margin-top:20px}
+.footer{color:#ffe5ed;font:12px system-ui;margin-top:18px}
+.float{position:fixed;bottom:-50px;z-index:1;pointer-events:none;animation:rise linear forwards;opacity:.85}@keyframes rise{to{transform:translateY(-115vh) rotate(380deg);opacity:0}}
+.glow{position:absolute;inset:-10px;border-radius:30px;pointer-events:none;box-shadow:0 0 40px #ff9ab855;animation:glow 3s ease-in-out infinite alternate}@keyframes glow{to{box-shadow:0 0 65px #ff9ab899}}
+</style></head>
+<body><main class="wrap"><div class="eyebrow">A little surprise, just for you</div><section class="card"><div class="glow"></div>
+<div class="bigheart">❤️</div><h1>To Aluel Kunjok</h1><p class="sub">There is something I want to tell you…</p>
+<button id="open">Open your love letter 💌</button>
+<article class="letter" id="letter">
+<p>My love,</p>
+<p>I just wanted to remind you how special you are to me. You bring a kind of happiness into my life that words can never fully explain, and I feel lucky to have you in my world.</p>
+<p>Your smile, your heart, and the little things that make you who you are mean more to me than you may realise. Even on ordinary days, thinking of you makes everything feel a little brighter.</p>
+<p>I may not always find the perfect words, but I hope you never doubt this: you are appreciated, cherished, and loved. I look forward to making more beautiful memories together, one moment at a time.</p>
+<p>Thank you for being you. This is a small reminder that you have a very special place in my heart.</p>
+<p class="sign">With all my love, always. ❤️<br><strong>Lual</strong><br><span style="font-size:15px">Lual ❤️</span></p>
+</article></section><div class="footer">Made with love ❤️</div></main>
+<script>
+const symbols=['❤','💗','💕','🌹','✨'];
+function floatOne(){const e=document.createElement('span');e.className='float';e.textContent=symbols[Math.floor(Math.random()*symbols.length)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(15+Math.random()*24)+'px';e.style.animationDuration=(5+Math.random()*6)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),12000)}
+setInterval(floatOne,420);
+document.getElementById('open').addEventListener('click',function(){document.getElementById('letter').style.display='block';this.style.display='none';for(let i=0;i<24;i++)setTimeout(floatOne,i*70)});
+</script></body></html>
